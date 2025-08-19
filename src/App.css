@@ -2,37 +2,94 @@
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
 .App-header {
-  background-color: #282c34;
+  background-color: #586c64;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  padding: 20px;
+}
+
+.game-container {
+  width: 100%;
+  max-width: 900px;
+}
+
+.game-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.game-header h1 {
+  margin: 0;
+  font-size: 2rem;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.score-container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.score {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #4ECDC4;
+}
+
+.reset-button {
+  background-color: #4ECDC4;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.reset-button:hover {
+  background-color: #45B7D1;
+}
+
+.game-over {
+  background-color: rgba(255, 107, 107, 0.2);
+  border: 2px solid #FF6B6B;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.game-over h2 {
+  margin-top: 0;
+  color: #FF6B6B;
+}
+
+.grid-container {
+  padding: 10px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.ball {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.instructions {
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 20px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.instructions p {
+  margin: 5px 0;
 }
